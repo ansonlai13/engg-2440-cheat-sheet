@@ -85,13 +85,17 @@ $$\exists c > 0, x_0 \geq 0: \quad |f(x)| \leq c \cdot g(x) \quad \forall x \geq
 $$\exists c > 0, x_0 \geq 0: \quad |f(x)| \geq c \cdot g(x) \quad \forall x \geq x_0$$
 (Lower bound - "grows at least like")
 
-### **Big-Theta Notation** ($f(x) = \Theta(g(x))$)
-$$f(x) = O(g(x)) \text{ AND } f(x) = \Omega(g(x))$$
-(Tight bound - "grows like")
-
 ### **Small-o Notation** ($f(x) = o(g(x))$)
-$$\lim_{x \to \infty} \frac{f(x)}{g(x)} = 0$$
-(Strictly smaller, $f$ dominated by $g$)
+$$\lim_{x\to\infty} \frac{f(x)}{g(x)} = 0$$
+(Strict upper bound - "grows strictly slower than")
+
+### **Small-omega Notation** ($f(x) = \omega(g(x))$)
+$$\lim_{x\to\infty} \frac{g(x)}{f(x)} = 0$$
+(Strict lower bound - "grows strictly faster than")
+
+### **Big-Theta Notation** ($f(x) = \Theta(g(x))$)
+$$f(x) = O(g(x)) \land f(x) = \Omega(g(x))$$
+(Tight bound - "grows like")
 
 ### **Properties**
 - **Transitivity:** $P(f) = P(g) \wedge P(g) = P(h) \Rightarrow P(f) = P(h)$ ($P$ = O, o, $\Omega$, $\omega$, $\Theta$)
